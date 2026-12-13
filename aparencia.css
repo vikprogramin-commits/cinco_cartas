@@ -1,0 +1,126 @@
+ /*geral*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*fundo*/
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:arial,sans-serif;
+    background: linear-gradient(135deg, #061746, #122b66, #1d4481, #4672aa, #5f94d8);
+color: #f8ffff;
+}
+/*principal*/ 
+.container{
+    text-align: center;
+    background: rgba(193, 223, 248, 0.08);
+    padding: 45px 30px;
+    border-radius: 30px;
+    width: 85%;
+    max-width: 450px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.411);
+}
+ a{ color:#ffffff; text-decoration:none; }
+
+.menu-cartas{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(70px, 1fr));
+    gap:12px;
+    margin-top:25px;
+}
+.bloco{
+    padding:25px 0;
+    font-size:20px;
+    background:rgba(255,255,255,0.15);
+    border-radius:15px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    transition:transform .2s;
+}
+.bloco:hover{ transform:translateY(-4px); }
+
+.botao{
+    display:inline-block;
+    padding:12px 24px;
+    background:rgba(255, 255, 255, 0.269);
+    border-radius:15px;
+}
+a{ color:#ffffff; text-decoration:none; }
+
+
+
+
+/* sobe o conteúdo para o topo (só na página das cartas) */
+.topo{
+    align-items:flex-start;
+    padding-top:40px;
+}
+
+.container h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+.container p{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+/* quadradinhos */
+.menu-cartas{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(70px, 1fr));
+    gap:12px;
+}
+
+
+
+/*titulo*/
+h1{
+    font-size: 26px;
+    margin-bottom: 20px;
+    font-weight: 540;
+
+}
+/*mensagem*/
+p{
+    font-size: 15px;
+    color: #cbe0fb;
+    margin-bottom: 30px;
+}
+/*botão*/
+button{
+    background: #7ea6da;
+    color: #0a1536;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 30px;
+    font-size: 16px;
+    cursor: pointer;
+}
+/*entrada suave*/
+.container{
+    animation: aparecer 4s ease; 
+}
+@keyframes aparecer {
+    from{
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* anima botam */
+button {
+transition: all 0.3s ease;
+
+}
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 18px rgba(13, 140, 245, 0.315);
+}
